@@ -11,36 +11,492 @@
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
   <style>
     :root{--bg:#090611;--panel:#110b1d;--ink:#f5f0ff;--muted:#ada4bd;--purple:#a77aff;--pink:#e597ff;--line:rgba(211,185,255,.15);--wrap:1160px}
-    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font-family:'DM Sans',sans-serif;line-height:1.6}a{color:inherit;text-decoration:none}.shell{overflow:hidden;position:relative}.shell:before{content:"";position:absolute;inset:0;pointer-events:none;background:radial-gradient(ellipse 55% 35% at 72% 16%,rgba(112,45,204,.18),transparent 75%),radial-gradient(ellipse 40% 35% at 5% 70%,rgba(103,55,177,.1),transparent 75%)}.wrap{width:min(var(--wrap),calc(100% - 48px));margin:auto;position:relative}.nav{height:82px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line)}.brand{display:flex;align-items:center;gap:13px;font-family:'Space Grotesk',sans-serif;font-size:15px;letter-spacing:.03em;font-weight:700}.brand img{width:43px;height:43px;object-fit:contain}.brand small{display:block;color:#a89cb9;font:600 9px 'DM Sans',sans-serif;letter-spacing:.29em;margin-top:1px}.navlinks{display:flex;gap:34px;color:#d6cde3;font-size:13px}.navlinks a:hover{color:var(--pink)}.nav-cta,.button{display:inline-flex;align-items:center;justify-content:center;gap:10px;border:1px solid rgba(204,166,255,.42);border-radius:5px;padding:11px 17px;font-weight:700;font-size:13px;transition:.2s}.nav-cta:hover,.button:hover{transform:translateY(-2px);border-color:var(--pink);box-shadow:0 8px 30px #9b4aff35}.hero{min-height:645px;display:grid;grid-template-columns:1.03fr .97fr;align-items:center;padding:70px 0 82px}.eyebrow{display:flex;align-items:center;gap:11px;color:#c29bff;letter-spacing:.2em;text-transform:uppercase;font-size:10px;font-weight:700}.eyebrow:before{content:"";height:1px;width:25px;background:var(--purple)}h1,h2,h3,p{margin-top:0}h1,h2,h3{font-family:'Space Grotesk',sans-serif}h1{font-size:clamp(50px,6.1vw,80px);line-height:.99;letter-spacing:-.065em;margin:24px 0}.gradient{background:linear-gradient(110deg,#fff 8%,#d4b6ff 48%,#a075ff 95%);-webkit-background-clip:text;background-clip:text;color:transparent}.hero-copy>p{max-width:490px;color:#b9b0c8;font-size:16px;line-height:1.8}.actions{display:flex;gap:13px;margin-top:32px}.button.primary{background:linear-gradient(120deg,#a16cff,#733ee0);border-color:transparent;color:white;padding:14px 20px}.button.subtle{color:#e6d9fa;border-color:var(--line)}.arrow{font-size:17px;line-height:1}.hero-art{height:420px;position:relative;display:grid;place-items:center;perspective:900px}.halo{position:absolute;width:360px;height:360px;border-radius:50%;background:radial-gradient(circle,rgba(141,74,241,.26),rgba(141,74,241,.04) 50%,transparent 72%);filter:blur(3px)}.orbit{position:absolute;width:350px;height:350px;border:1px solid #c298ff25;border-radius:50%;transform:rotateX(69deg) rotateZ(-25deg)}.orbit.two{width:420px;height:420px;transform:rotateX(69deg) rotateZ(35deg);border-color:#b067ff1c}.shard{position:absolute;filter:drop-shadow(0 0 38px #9454ff70);animation:float 6s ease-in-out infinite}.shard svg{width:230px;height:310px}.shard.small{transform:translate(-137px,108px) rotate(-26deg) scale(.56);animation-delay:-2s;filter:drop-shadow(0 0 28px #a84cff55)}.shard.small.right{transform:translate(136px,100px) rotate(26deg) scale(.54);animation-delay:-4s}.spark{position:absolute;width:4px;height:4px;border-radius:50%;background:#ead3ff;box-shadow:0 0 12px 3px #bd82ff;animation:pulse 3s ease-in-out infinite}.s1{top:61px;left:24%}.s2{top:105px;right:14%;animation-delay:-1s}.s3{bottom:80px;right:25%;animation-delay:-2s}.s4{bottom:133px;left:10%;animation-delay:-.6s}@keyframes float{0%,100%{translate:0 0}50%{translate:0 -12px}}@keyframes pulse{0%,100%{opacity:.25;scale:.8}50%{opacity:1;scale:1.3}}
-    .strip{border-block:1px solid var(--line);background:#ffffff04}.strip-inner{min-height:83px;display:flex;align-items:center;justify-content:space-between;gap:20px}.strip-label{color:#8f849e;text-transform:uppercase;letter-spacing:.16em;font-size:10px}.strip-note{font-family:'Space Grotesk',sans-serif;font-size:13px;color:#d9cee7}.strip-note span{color:#b895ff;margin-right:9px}.section{padding:108px 0}.section-top{display:flex;justify-content:space-between;align-items:end;gap:32px;margin-bottom:38px}.section h2{font-size:clamp(36px,4.5vw,55px);line-height:1.05;letter-spacing:-.055em;margin:15px 0 0}.section-intro{max-width:370px;color:var(--muted);font-size:14px;margin:0 0 4px}.game-card{display:grid;grid-template-columns:1.03fr .97fr;min-height:400px;border:1px solid var(--line);background:linear-gradient(115deg,#171021,#100a18 72%);border-radius:8px;overflow:hidden}.game-visual{position:relative;min-height:360px;display:grid;place-items:center;overflow:hidden;background:radial-gradient(ellipse at 50% 46%,#683c9a 0%,#29163f 36%,#120c1c 72%)}.game-visual:before,.game-visual:after{content:"";position:absolute;width:1px;height:130%;top:-15%;left:30%;background:linear-gradient(transparent,#d0a6ff42,transparent);transform:rotate(33deg)}.game-visual:after{left:75%;transform:rotate(-28deg);height:155%}.moon{position:absolute;width:160px;height:160px;top:50px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#f4d9ff,#be8dff 38%,#7c43bb 75%);box-shadow:0 0 60px #bd78ff75;opacity:.75}.mountain{position:absolute;bottom:-50px;width:115%;height:57%;background:linear-gradient(140deg,#472969,#1a1028 68%);clip-path:polygon(0 82%,18% 32%,29% 66%,47% 6%,64% 64%,78% 25%,100% 78%,100% 100%,0 100%)}.mountain.back{bottom:14px;width:130%;height:42%;background:linear-gradient(155deg,#9160b6,#3a2255 65%);opacity:.65;clip-path:polygon(0 75%,22% 16%,40% 66%,57% 4%,76% 60%,91% 28%,100% 72%,100% 100%,0 100%)}.visual-caption{z-index:2;position:absolute;left:28px;bottom:24px;text-transform:uppercase;letter-spacing:.2em;font-size:9px;color:#eadbff}.game-info{padding:48px;display:flex;flex-direction:column;justify-content:center}.game-info h3{font-size:clamp(28px,3vw,40px);letter-spacing:-.045em;line-height:1.07;margin:19px 0 15px}.game-info p{color:var(--muted);font-size:14px;line-height:1.8;max-width:420px}.tags{display:flex;gap:8px;margin:11px 0 25px}.tag{font-size:10px;color:#d4c4e9;border:1px solid var(--line);padding:5px 9px;border-radius:2px}.game-info .button{align-self:flex-start}.about{padding-top:40px}.about-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}.about-card{padding:24px 23px 26px;border:1px solid var(--line);background:linear-gradient(145deg,#ffffff08,#ffffff02);border-radius:6px}.card-num{color:#b687fa;font:600 11px 'Space Grotesk',sans-serif;letter-spacing:.12em}.about-card h3{font-size:18px;margin:24px 0 8px}.about-card p{font-size:12px;line-height:1.8;color:var(--muted);margin:0}.closing{padding:22px 0 98px}.closing-inner{border:1px solid #c8a2ff29;background:radial-gradient(ellipse at 50% 0%,#7441aa2b,transparent 70%),#130d1e;padding:53px 28px;text-align:center;border-radius:7px}.closing-inner h2{font-size:clamp(30px,4vw,45px);letter-spacing:-.05em;margin:14px 0 10px}.closing-inner p{color:var(--muted);font-size:14px;margin-bottom:24px}.closing-inner .button{margin:auto}.footer{border-top:1px solid var(--line);padding:23px 0 30px;display:flex;align-items:center;justify-content:space-between;color:#82798f;font-size:11px}.footer-brand{display:flex;align-items:center;gap:9px;color:#d8cce8;font-family:'Space Grotesk',sans-serif;font-weight:700}.footer-brand img{width:26px;height:26px;object-fit:contain}.footer a:hover{color:var(--pink)}
-    @media(max-width:760px){.wrap{width:min(100% - 36px,var(--wrap))}.nav{height:70px}.navlinks{gap:18px}.navlinks a:nth-child(1){display:none}.nav-cta{padding:9px 11px;font-size:11px}.brand{font-size:13px}.brand img{width:37px;height:37px}.hero{grid-template-columns:1fr;min-height:unset;padding:76px 0 34px}.hero-copy{z-index:2}.hero-art{height:330px;margin-top:0}.hero h1{max-width:560px}.hero-art .shard svg{width:190px;height:255px}.strip-inner{padding:18px 0;min-height:unset;flex-wrap:wrap}.strip-note{font-size:12px}.section{padding:76px 0}.section-top{align-items:flex-start;flex-direction:column;gap:18px}.game-card{grid-template-columns:1fr}.game-visual{min-height:300px}.game-info{padding:32px 26px 34px}.about{padding-top:10px}.about-grid{grid-template-columns:1fr}.about-card{padding:20px}.about-card h3{margin-top:15px}.closing{padding-bottom:70px}}
-    @media(max-width:430px){.navlinks{display:none}.hero{padding-top:61px}h1{font-size:51px}.hero-copy>p{font-size:14px}.actions{flex-wrap:wrap}.hero-art{height:295px}.orbit{width:280px;height:280px}.orbit.two{width:340px;height:340px}.strip-inner{justify-content:flex-start;column-gap:15px}.strip-label{width:100%}.strip-note{font-size:11px}.footer{gap:12px;flex-wrap:wrap}.game-visual{min-height:255px}}
-    @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    body{margin:0;background:var(--bg);color:var(--ink);font-family:'DM Sans',sans-serif;line-height:1.6}
+    a{color:inherit;text-decoration:none}
+    [hidden]{display:none!important}
+    :focus-visible{outline:2px solid var(--pink);outline-offset:3px}
+    .shell{overflow:hidden;position:relative}
+    .shell:before{content:"";position:absolute;inset:0;pointer-events:none;background:radial-gradient(ellipse 55% 35% at 72% 16%,rgba(112,45,204,.2),transparent 75%),radial-gradient(ellipse 40% 35% at 5% 70%,rgba(103,55,177,.1),transparent 75%)}
+    .wrap{width:min(var(--wrap),calc(100% - 48px));margin-inline:auto;position:relative}
+    h1,h2,h3,p{margin-top:0}
+    h1,h2,h3{font-family:'Space Grotesk',sans-serif}
+
+    .nav{height:82px;display:flex;align-items:center;justify-content:space-between;gap:16px;border-bottom:1px solid var(--line)}
+    .brand{display:flex;align-items:center;gap:13px;font:700 15px 'Space Grotesk',sans-serif;letter-spacing:.03em;line-height:1.3}
+    .brand img,.brand svg{width:43px;height:43px;object-fit:contain}
+    .brand small{display:block;color:#a89cb9;font:600 9px 'DM Sans',sans-serif;letter-spacing:.29em}
+    .navlinks{display:flex;gap:34px;color:#d6cde3;font-size:13px}
+    .navlinks a:hover,.footer a:hover{color:var(--pink)}
+    .button{display:inline-flex;align-items:center;justify-content:center;gap:10px;border:1px solid rgba(204,166,255,.42);border-radius:5px;padding:11px 17px;background:transparent;color:inherit;font:700 13px 'DM Sans',sans-serif;cursor:pointer;transition:.2s}
+    .button:hover{transform:translateY(-2px);border-color:var(--pink);box-shadow:0 8px 30px #9b4aff35}
+    .button.primary{background:linear-gradient(120deg,#9560f5,#6d38da);border-color:transparent;color:#fff;padding:14px 20px}
+    .button.subtle{color:#e6d9fa;border-color:var(--line)}
+
+    .hero{display:flex;flex-direction:column;align-items:center;text-align:center;padding:52px 0 40px}
+    .hero-copy{position:relative;z-index:2;display:flex;flex-direction:column;align-items:center}
+    #crystalStage{width:100%;height:500px}
+    .portals{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;padding-top:350px;position:relative;z-index:2}
+    .portal{display:block;min-width:132px;border:1px solid #c8a2ff55;border-radius:8px;background:#150e24e6;color:var(--ink);padding:8px 12px;font:700 14px 'Space Grotesk',sans-serif;line-height:1.35;text-align:center;cursor:pointer;transition:border-color .2s,background .2s}
+    .portal small{display:block;font:400 11px 'DM Sans',sans-serif;color:#b9aecb}
+    .portal:hover,.portal:focus-visible,.portal.hot{border-color:var(--pink);background:#35205c}
+    .live .portals{display:block;position:static;padding:0}
+    .live .portal{position:absolute;transform:translateX(-50%);white-space:nowrap}
+    .eyebrow{display:flex;align-items:center;gap:11px;color:#c29bff;letter-spacing:.2em;text-transform:uppercase;font-size:10px;font-weight:700}
+    .eyebrow:before{content:"";height:1px;width:25px;background:var(--purple)}
+    h1{font-size:clamp(42px,5.4vw,70px);line-height:1.02;letter-spacing:-.055em;margin:20px 0 16px}
+    .gradient{background:linear-gradient(110deg,#fff 8%,#d4b6ff 48%,#a075ff 95%);-webkit-background-clip:text;background-clip:text;color:transparent}
+    .hero-copy>p{max-width:600px;color:#b9b0c8;font-size:16px;line-height:1.8;margin:0}
+
+    .stage{position:relative;height:520px}
+    .stage canvas{position:absolute;inset:0;width:100%;height:100%;display:block;cursor:grab;touch-action:pan-y}
+    .stage canvas:active{cursor:grabbing}
+    .stage canvas.hot{cursor:pointer}
+    .fallback{position:absolute;inset:0;margin:auto;width:230px;height:310px;filter:drop-shadow(0 0 38px #9454ff90)}
+    .controls{position:absolute;z-index:2;display:flex;flex-wrap:wrap;justify-content:center;gap:8px;left:0;right:0;bottom:0}
+    .chip{border:1px solid var(--line);background:#150e24cc;color:#e6d9fa;border-radius:20px;padding:7px 14px;font:600 12px 'DM Sans',sans-serif;cursor:pointer}
+    .chip:hover{border-color:var(--pink)}
+    .chip[aria-pressed="true"]{background:#7a46d8;border-color:transparent;color:#fff}
+    .hint{position:absolute;top:6px;right:0;left:0;text-align:center;color:#a99dbb;font-size:12px;margin:0;pointer-events:none}
+
+    .strip{border-block:1px solid var(--line);background:#ffffff04}
+    .strip-inner{min-height:83px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px 24px;padding-block:14px}
+    .strip-label{color:#9a8fa9;text-transform:uppercase;letter-spacing:.16em;font-size:10px}
+    .strip-note{font:400 13px 'Space Grotesk',sans-serif;color:#d9cee7}
+    .strip-note span{color:#b895ff;margin-right:9px}
+
+    .section{padding-block:104px 0}
+    .section-top{display:flex;justify-content:space-between;align-items:end;gap:32px;margin-bottom:38px}
+    .section h2{font-size:clamp(34px,4.5vw,55px);line-height:1.05;letter-spacing:-.05em;margin:15px 0 0}
+    .section-intro{max-width:370px;color:var(--muted);font-size:14px;margin:0 0 4px}
+
+    .game-card{display:grid;grid-template-columns:1.25fr .75fr;border:1px solid var(--line);background:linear-gradient(115deg,#171021,#100a18 72%);border-radius:8px;overflow:hidden}
+    .game-visual{height:auto;min-height:500px;background:radial-gradient(ellipse at 50% 40%,#5a3488 0%,#27153d 40%,#100a19 75%);transition:background .4s}
+    .game-visual.night{background:radial-gradient(ellipse at 50% 30%,#25205a 0%,#120e2c 45%,#080611 80%)}
+    .game-visual .controls{bottom:18px}
+    .game-visual .hint{top:16px}
+    .game-info{padding:44px;display:flex;flex-direction:column;justify-content:center}
+    .game-info h3{font-size:clamp(28px,3vw,40px);letter-spacing:-.04em;line-height:1.07;margin:19px 0 15px}
+    .game-info p{color:var(--muted);font-size:14px;line-height:1.8}
+    .tags{display:flex;flex-wrap:wrap;gap:8px;margin:5px 0 25px}
+    .tag{font-size:11px;color:#d4c4e9;border:1px solid var(--line);padding:4px 9px;border-radius:2px}
+    .game-actions{display:flex;flex-wrap:wrap;gap:10px}
+
+    .about-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}
+    .about-card{padding:26px 23px;border:1px solid var(--line);background:linear-gradient(145deg,#ffffff0a,#ffffff02);border-radius:6px;transform:perspective(700px) rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg));transition:transform .15s,border-color .2s}
+    .about-card:hover{border-color:#c8a2ff66}
+    .about-card svg{width:30px;height:40px;filter:drop-shadow(0 0 12px #a96bff88)}
+    .about-card h3{font-size:18px;margin:20px 0 8px}
+    .about-card p{font-size:13px;line-height:1.8;color:var(--muted);margin:0}
+
+    .closing{padding:100px 0 98px}
+    .closing-inner{border:1px solid #c8a2ff29;background:radial-gradient(ellipse at 50% 0%,#7441aa3d,transparent 70%),#130d1e;padding:53px 28px;text-align:center;border-radius:7px}
+    .closing-inner h2{font-size:clamp(30px,4vw,45px);letter-spacing:-.045em;line-height:1.15;margin:0 0 10px}
+    .closing-inner p{color:var(--muted);font-size:14px;margin-bottom:24px}
+    .footer{border-top:1px solid var(--line);padding-block:23px 30px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px;color:#8e859b;font-size:12px}
+    .footer-brand{display:flex;align-items:center;gap:9px;color:#d8cce8;font:700 12px 'Space Grotesk',sans-serif}
+    .footer-brand img,.footer-brand svg{width:26px;height:26px;object-fit:contain}
+
+    @media(max-width:860px){
+      #crystalStage{height:480px}
+      .game-card{grid-template-columns:minmax(0,1fr)}
+      .game-visual{margin-top:0;min-height:430px}
+      .game-info{padding:32px 26px 34px}
+      .section{padding-top:76px}
+      .section-top{align-items:flex-start;flex-direction:column;gap:18px}
+      .about-grid{grid-template-columns:1fr}
+      .closing{padding-block:76px 70px}
+    }
+    @media(max-width:560px){
+      .wrap{width:calc(100% - 36px)}
+      .navlinks{display:none}
+      .nav .button{padding:9px 11px;font-size:11px}
+      .brand{font-size:12px;gap:9px}
+      .brand img,.brand svg{width:34px;height:34px}
+      .portal{min-width:0;font-size:13px;padding:6px 9px}
+      .portal small{font-size:10px}
+      .game-visual{min-height:400px}
+    }
+    @media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition-duration:.01ms!important}}
   </style>
 </head>
 <body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="shard" viewBox="0 0 200 270"><path d="M100 5 181 123 101 265 19 124Z" fill="#9858df"/><path d="M100 5 101 265 19 124Z" fill="#401b75"/><path d="m100 5 81 118-80 35Z" fill="#d4a4ff"/></symbol>
+  </defs>
+</svg>
 <div class="shell">
   <header class="wrap nav">
-    <a class="brand" href="#start" aria-label="Pentaschard Studios Startseite"><img src="pentaschard-logo.png" alt=""><span>PENTASCHARD<small>STUDIOS</small></span></a>
+    <a class="brand" href="#start" aria-label="Pentaschard Studios Startseite"><img class="logo" src="pentaschard-logo.png" alt=""><span>PENTASCHARD<small>STUDIOS</small></span></a>
     <nav class="navlinks" aria-label="Hauptnavigation"><a href="#spiel">Unser Spiel</a><a href="#studio">Studio</a></nav>
-    <a class="nav-cta" href="https://www.roblox.com/de/games/124732402156803/Die-Splitterlande" target="_blank" rel="noopener noreferrer">Auf Roblox entdecken <span class="arrow">↗</span></a>
+    <a class="button" href="https://www.roblox.com/de/games/124732402156803/Die-Splitterlande" target="_blank" rel="noopener noreferrer">Auf Roblox entdecken ↗</a>
   </header>
   <main id="start">
     <section class="wrap hero">
-      <div class="hero-copy"><div class="eyebrow">Ein kleines Studio. Große Welten.</div><h1>Welten aus<br><span class="gradient">neuen Splittern.</span></h1><p>Wir sind Pentaschard Studios. Ein kleines Entwicklerteam mit einer großen Faszination für fantastische Welten, besondere Momente und Spiele, die im Kopf bleiben.</p><div class="actions"><a class="button primary" href="#spiel">Unser erstes Spiel <span class="arrow">↓</span></a><a class="button subtle" href="#studio">Das Studio kennenlernen</a></div></div>
-      <div class="hero-art" aria-hidden="true"><div class="halo"></div><div class="orbit"></div><div class="orbit two"></div><i class="spark s1"></i><i class="spark s2"></i><i class="spark s3"></i><i class="spark s4"></i>
-        <div class="shard"><svg viewBox="0 0 200 270" fill="none"><path d="M100 5 181 123 101 265 19 124 100 5Z" fill="url(#a)"/><path d="M100 5 101 265 19 124 100 5Z" fill="url(#b)"/><path d="m100 5 81 118-80 35L100 5Z" fill="#D4A4FF" fill-opacity=".56"/><path d="m101 158 80-35-80 142-1-107Z" fill="#581A9A" fill-opacity=".56"/><defs><linearGradient id="a" x1="170" y1="42" x2="59" y2="225" gradientUnits="userSpaceOnUse"><stop stop-color="#D99AFF"/><stop offset="1" stop-color="#501D8E"/></linearGradient><linearGradient id="b" x1="38" y1="70" x2="126" y2="224" gradientUnits="userSpaceOnUse"><stop stop-color="#9B5BE9"/><stop offset="1" stop-color="#271052"/></linearGradient></defs></svg></div>
-        <div class="shard small"><svg viewBox="0 0 200 270"><path d="M100 5 181 123 101 265 19 124 100 5Z" fill="#9858DF"/><path d="M100 5 101 265 19 124 100 5Z" fill="#401B75"/><path d="m100 5 81 118-80 35L100 5Z" fill="#D4A4FF"/></svg></div><div class="shard small right"><svg viewBox="0 0 200 270"><path d="M100 5 181 123 101 265 19 124 100 5Z" fill="#9858DF"/><path d="M100 5 101 265 19 124 100 5Z" fill="#401B75"/><path d="m100 5 81 118-80 35L100 5Z" fill="#D4A4FF"/></svg></div>
+      <div class="hero-copy">
+        <div class="eyebrow">Ein kleines Studio. Große Welten.</div>
+        <h1>Welten aus <span class="gradient">neuen Splittern.</span></h1>
+        <p>Wir sind Pentaschard Studios. Ein kleines Entwicklerteam mit einer großen Faszination für fantastische Welten, besondere Momente und Spiele, die im Kopf bleiben.</p>
+      </div>
+      <div class="stage" id="crystalStage">
+        <svg class="fallback" aria-hidden="true"><use href="#shard"/></svg>
+        <p class="hint" data-3d hidden>Wähle einen Kristall. Mausrad oder Ziehen dreht den Kreis</p>
+        <nav class="portals" aria-label="Kristall-Menü">
+          <a class="portal" href="#spiel">Unser Spiel<small>Die Splitterlande</small></a>
+          <a class="portal" href="#studio">Das Team<small>Wer wir sind</small></a>
+          <a class="portal" href="https://www.roblox.com/de/games/124732402156803/Die-Splitterlande" target="_blank" rel="noopener noreferrer">Jetzt spielen<small>Auf Roblox ↗</small></a>
+          <a class="portal" href="#werte">Was uns antreibt<small>Unsere Werte</small></a>
+          <button class="portal share">Teilen<small>Freunde einladen</small></button>
+        </nav>
+        <div class="controls" data-3d hidden><button class="chip" id="motionBtn" aria-pressed="false">Animation anhalten</button></div>
       </div>
     </section>
-    <div class="strip"><div class="wrap strip-inner"><span class="strip-label">Was uns antreibt</span><span class="strip-note"><span>✳</span>Eigene Welten</span><span class="strip-note"><span>✳</span>Gemeinsam spielen</span><span class="strip-note"><span>✳</span>Mit Herz entwickelt</span></div></div>
-    <section class="wrap section" id="spiel"><div class="section-top"><div><div class="eyebrow">Unser erstes Abenteuer</div><h2>Willkommen in<br><span class="gradient">den Splitterlanden.</span></h2></div><p class="section-intro">Eine Welt voller Geheimnisse wartet auf dich. Pack deine Neugier ein und finde heraus, was hinter dem nächsten Horizont liegt.</p></div>
-      <article class="game-card"><div class="game-visual" aria-label="Stilisierte Fantasy-Landschaft mit violettem Mond"><div class="moon"></div><div class="mountain"></div><div class="mountain back"></div><span class="visual-caption">Jedes Fragment erzählt eine Geschichte</span></div><div class="game-info"><div class="eyebrow">Jetzt auf Roblox</div><h3>Die Splitterlande</h3><p>Unser erstes Spiel führt dich in eine geheimnisvolle Welt, die darauf wartet, von dir entdeckt zu werden. Mach dich auf den Weg und erlebe die Splitterlande selbst.</p><div class="tags"><span class="tag">Abenteuer</span><span class="tag">Fantasy</span><span class="tag">Roblox</span></div><a class="button primary" href="https://www.roblox.com/de/games/124732402156803/Die-Splitterlande" target="_blank" rel="noopener noreferrer">Spiel auf Roblox finden <span class="arrow">↗</span></a></div></article>
+
+    <div class="strip" id="werte"><div class="wrap strip-inner"><span class="strip-label">Was uns antreibt</span><span class="strip-note"><span>✳</span>Eigene Welten</span><span class="strip-note"><span>✳</span>Gemeinsam spielen</span><span class="strip-note"><span>✳</span>Mit Herz entwickelt</span></div></div>
+
+    <section class="wrap section" id="spiel">
+      <div class="section-top"><div><div class="eyebrow">Unser erstes Abenteuer</div><h2>Willkommen in<br><span class="gradient">den Splitterlanden.</span></h2></div><p class="section-intro">Eine Welt voller Geheimnisse wartet auf dich. Pack deine Neugier ein und finde heraus, was hinter dem nächsten Horizont liegt.</p></div>
+      <article class="game-card">
+        <div class="stage game-visual" id="worldStage">
+          <svg class="fallback" aria-hidden="true"><use href="#shard"/></svg>
+          <p class="hint" data-3d hidden>Künstlerische Darstellung. Ziehen zum Umkreisen</p>
+          <div class="controls" data-3d hidden>
+            <button class="chip" data-time="dusk" aria-pressed="true">Dämmerung</button>
+            <button class="chip" data-time="night" aria-pressed="false">Nacht</button>
+          </div>
+        </div>
+        <div class="game-info">
+          <div class="eyebrow">Jetzt auf Roblox</div>
+          <h3>Die Splitterlande</h3>
+          <p>Unser erstes Spiel führt dich in eine geheimnisvolle Welt, die darauf wartet, von dir entdeckt zu werden. Mach dich auf den Weg und erlebe die Splitterlande selbst.</p>
+          <div class="tags"><span class="tag">Abenteuer</span><span class="tag">Fantasy</span><span class="tag">Roblox</span></div>
+          <div class="game-actions">
+            <a class="button primary" href="https://www.roblox.com/de/games/124732402156803/Die-Splitterlande" target="_blank" rel="noopener noreferrer">Auf Roblox spielen ↗</a>
+            <button class="button subtle share" aria-live="polite">Mit Freunden teilen</button>
+          </div>
+        </div>
+      </article>
     </section>
-    <section class="wrap section about" id="studio"><div class="section-top"><div><div class="eyebrow">Das Studio</div><h2>Klein im Team.<br><span class="gradient">Groß in Ideen.</span></h2></div><p class="section-intro">Pentaschard Studios ist ein unabhängiges kleines Team. Wir bauen Spiele, weil wir selbst gern neue Welten betreten.</p></div><div class="about-grid"><article class="about-card"><span class="card-num">01 / NEUGIER</span><h3>Welten entdecken</h3><p>Wir lieben Orte mit Geheimnissen, Geschichten und Ecken, die zum Erkunden einladen.</p></article><article class="about-card"><span class="card-num">02 / HANDWERK</span><h3>Mit Herz gemacht</h3><p>Jede Idee beginnt klein. Gemeinsam machen wir daraus ein Abenteuer, das man erleben kann.</p></article><article class="about-card"><span class="card-num">03 / GEMEINSAM</span><h3>Zusammen spielen</h3><p>Die schönsten Erinnerungen entstehen, wenn man sie teilt. Komm mit in die Splitterlande.</p></article></div></section>
-    <section class="wrap closing"><div class="closing-inner"><div class="eyebrow" style="justify-content:center">Dein Abenteuer wartet</div><h2>Bereit für die Splitterlande?</h2><p>Entdecke unser erstes Spiel auf Roblox.</p><a class="button primary" href="https://www.roblox.com/de/games/124732402156803/Die-Splitterlande" target="_blank" rel="noopener noreferrer">Jetzt auf Roblox spielen <span class="arrow">↗</span></a></div></section>
+
+    <section class="wrap section" id="studio">
+      <div class="section-top"><div><div class="eyebrow">Das Studio</div><h2>Klein im Team.<br><span class="gradient">Groß in Ideen.</span></h2></div><p class="section-intro">Pentaschard Studios ist ein unabhängiges kleines Team. Wir bauen Spiele, weil wir selbst gern neue Welten betreten.</p></div>
+      <div class="about-grid">
+        <article class="about-card"><svg aria-hidden="true"><use href="#shard"/></svg><h3>Welten entdecken</h3><p>Wir lieben Orte mit Geheimnissen, Geschichten und Ecken, die zum Erkunden einladen.</p></article>
+        <article class="about-card"><svg aria-hidden="true"><use href="#shard"/></svg><h3>Mit Herz gemacht</h3><p>Jede Idee beginnt klein. Gemeinsam machen wir daraus ein Abenteuer, das man erleben kann.</p></article>
+        <article class="about-card"><svg aria-hidden="true"><use href="#shard"/></svg><h3>Zusammen spielen</h3><p>Die schönsten Erinnerungen entstehen, wenn man sie teilt. Komm mit in die Splitterlande.</p></article>
+      </div>
+    </section>
+
+    <section class="wrap closing"><div class="closing-inner"><h2>Bereit für die Splitterlande?</h2><p>Entdecke unser erstes Spiel auf Roblox.</p><a class="button primary" href="https://www.roblox.com/de/games/124732402156803/Die-Splitterlande" target="_blank" rel="noopener noreferrer">Jetzt auf Roblox spielen ↗</a></div></section>
   </main>
-  <footer class="wrap footer"><a class="footer-brand" href="#start"><img src="pentaschard-logo.png" alt="">Pentaschard Studios</a><span>Mit Herz gemacht. Fragment für Fragment.</span><a href="#start">Zurück nach oben ↑</a></footer>
+  <footer class="wrap footer"><a class="footer-brand" href="#start"><img class="logo" src="pentaschard-logo.png" alt="">Pentaschard Studios</a><span>Mit Herz gemacht. Fragment für Fragment.</span><a href="#start">Zurück nach oben ↑</a></footer>
 </div>
+
+<script>
+  // Ersatz-Splitter, falls das Logo fehlt
+  document.querySelectorAll('img.logo').forEach(img => {
+    const swap = () => img.outerHTML = '<svg aria-hidden="true"><use href="#shard"/></svg>';
+    if (img.complete && !img.naturalWidth) swap(); else img.addEventListener('error', swap);
+  });
+
+  // Teilen: Systemdialog, sonst Link kopieren
+  document.querySelectorAll('.share').forEach(shareBtn => { const original = shareBtn.innerHTML;
+  shareBtn.addEventListener('click', async () => {
+    const url = 'https://www.roblox.com/de/games/124732402156803/Die-Splitterlande';
+    try {
+      if (navigator.share) return await navigator.share({ title: 'Die Splitterlande', url });
+      await navigator.clipboard.writeText(url);
+      shareBtn.textContent = 'Link kopiert';
+    } catch (e) {
+      if (e.name === 'AbortError') return;
+      prompt('Link zum Kopieren:', url);
+    }
+    setTimeout(() => shareBtn.innerHTML = original, 2200);
+  }); });
+
+  // 3D-Neigung der Karten
+  if (matchMedia('(hover:hover) and (prefers-reduced-motion:no-preference)').matches) {
+    document.querySelectorAll('.about-card').forEach(card => {
+      card.addEventListener('pointermove', e => {
+        const r = card.getBoundingClientRect();
+        card.style.setProperty('--ry', ((e.clientX - r.left) / r.width - .5) * 10 + 'deg');
+        card.style.setProperty('--rx', (.5 - (e.clientY - r.top) / r.height) * 10 + 'deg');
+      });
+      card.addEventListener('pointerleave', () => { card.style.removeProperty('--rx'); card.style.removeProperty('--ry'); });
+    });
+  }
+</script>
+
+<script type="module">
+import * as THREE from 'https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js';
+
+let motion = !matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+// Fester Zufall: die Welt sieht bei jedem Besuch gleich aus
+let seed = 7;
+const rnd = (a = 0, b = 1) => a + (b - a) * ((seed = (seed * 16807) % 2147483647) / 2147483647);
+
+const flat = (color, extra = {}) => new THREE.MeshStandardMaterial({ color, flatShading: true, roughness: .35, metalness: .25, ...extra });
+
+function crystal(radius, height, color, glow = .35) {
+  const group = new THREE.Group();
+  const geo = new THREE.OctahedronGeometry(1);
+  geo.scale(radius, height / 2, radius);
+  group.add(new THREE.Mesh(geo, flat(color, { emissive: color, emissiveIntensity: glow, transparent: true, opacity: .93 })));
+  group.add(new THREE.LineSegments(new THREE.EdgesGeometry(geo), new THREE.LineBasicMaterial({ color: 0xe9d4ff, transparent: true, opacity: .45 })));
+  return group;
+}
+
+function dust(count, spread, size) {
+  const pos = new Float32Array(count * 3).map(() => rnd(-spread, spread));
+  const geo = new THREE.BufferGeometry().setAttribute('position', new THREE.BufferAttribute(pos, 3));
+  return new THREE.Points(geo, new THREE.PointsMaterial({ color: 0xd9b8ff, size, transparent: true, opacity: .75 }));
+}
+
+// Gemeinsame Bühne: Rendern, Ziehen, Pfeiltasten, Pause außerhalb des Bildschirms
+function stage(id, { distance, lookY = 0, height = 0, label, fit, orbit }, build) {
+  const el = document.getElementById(id);
+  let renderer;
+  try { renderer = new THREE.WebGLRenderer({ antialias: true, alpha: true }); }
+  catch { return; }
+  renderer.setPixelRatio(Math.min(devicePixelRatio, 2));
+  const canvas = renderer.domElement;
+  canvas.tabIndex = 0;
+  canvas.setAttribute('role', 'img');
+  canvas.setAttribute('aria-label', label + ' Mit den Pfeiltasten drehen.');
+  el.prepend(canvas);
+  el.querySelector('.fallback').remove();
+  el.querySelectorAll('[data-3d]').forEach(n => n.hidden = false);
+
+  const scene = new THREE.Scene();
+  const camera = new THREE.PerspectiveCamera(40, 1, .1, 100);
+  const root = new THREE.Group();
+  scene.add(root);
+
+  let yaw = 0, pitch = 0, spin = 0, drag = null, visible = true, time = 0, last = 0;
+  const pointer = new THREE.Vector2(9, 9);
+  const api = { el, scene, root, canvas, camera, pointer, click: null, update: null, redraw: () => frame(performance.now()) };
+
+  canvas.addEventListener('pointerdown', e => { drag = { x: e.clientX, y: e.clientY, moved: 0 }; spin = 0; canvas.setPointerCapture(e.pointerId); });
+  canvas.addEventListener('pointermove', e => {
+    const r = canvas.getBoundingClientRect();
+    pointer.set((e.clientX - r.left) / r.width * 2 - 1, 1 - (e.clientY - r.top) / r.height * 2);
+    if (!drag) return;
+    const dx = e.clientX - drag.x, dy = e.clientY - drag.y;
+    drag.x = e.clientX; drag.y = e.clientY; drag.moved += Math.abs(dx) + Math.abs(dy);
+    yaw += dx * .008; spin = dx * .008;
+    pitch = THREE.MathUtils.clamp(pitch + dy * .005, -.4, .6);
+  });
+  canvas.addEventListener('pointerup', () => { if (drag && drag.moved < 6) api.click?.(); drag = null; });
+  canvas.addEventListener('pointercancel', () => drag = null);
+  canvas.addEventListener('pointerleave', () => pointer.set(9, 9));
+  canvas.addEventListener('keydown', e => {
+    const step = { ArrowLeft: [-.2, 0], ArrowRight: [.2, 0], ArrowUp: [0, -.1], ArrowDown: [0, .1] }[e.key];
+    if (!step) return;
+    e.preventDefault();
+    yaw += step[0];
+    pitch = THREE.MathUtils.clamp(pitch + step[1], -.4, .6);
+  });
+
+  function frame(now) {
+    const dt = Math.min((now - last) / 1000, .05) || 0;
+    last = now;
+    if (motion) { time += dt; if (!drag && !orbit) yaw += dt * .12; }
+    if (!drag) { yaw += spin; spin *= .93; }
+    // Bei der Kreisbahn dreht nicht die ganze Szene, sondern nur die Anordnung
+    if (!orbit) root.rotation.set(pitch, yaw, 0);
+    api.update?.(time, dt, yaw);
+    renderer.render(scene, camera);
+  }
+
+  new ResizeObserver(() => {
+    const { clientWidth: w, clientHeight: h } = el;
+    if (!w || !h) return;
+    renderer.setSize(w, h, false);
+    camera.aspect = w / h;
+    // Auf schmalen Bildschirmen weiter weg, damit nichts abgeschnitten wird
+    const d = fit ? fit(camera.aspect) : distance / Math.min(1, camera.aspect);
+    camera.position.set(0, height ? height * d / distance : 0, d);
+    camera.lookAt(0, lookY, 0);
+    camera.updateProjectionMatrix();
+    api.redraw();
+  }).observe(el);
+
+  build(api);
+  new IntersectionObserver(([e]) => visible = e.isIntersecting).observe(el);
+  renderer.setAnimationLoop(now => { if (visible) frame(now); });
+  return api;
+}
+
+// ---------- Hero: fünf Kristalle als Menü ----------
+const tan = Math.tan(THREE.MathUtils.degToRad(20));
+const fitHero = aspect => aspect > 1.1 ? Math.max(3.1 / tan, 6 / (tan * aspect)) : Math.max(3 / tan, 2.9 / (tan * aspect));
+
+stage('crystalStage', { fit: fitHero, orbit: true, label: 'Ein grosser Kristall, um den vier kleinere kreisen. Jeder führt zu einem Bereich.' }, s => {
+  s.scene.add(new THREE.HemisphereLight(0xd8c2ff, 0x1a0833, 1.4));
+  const key = new THREE.DirectionalLight(0xffffff, 2.2); key.position.set(3, 4, 5); s.scene.add(key);
+  const rim = new THREE.PointLight(0xe060ff, 40); rim.position.set(-4, -1, -2); s.scene.add(rim);
+
+  // Reihenfolge wie im Menü: [Farbe, Radius, Höhe, Startwinkel auf der Kreisbahn]; der erste steht in der Mitte
+  const deg = THREE.MathUtils.degToRad;
+  const layout = [
+    [0x9b5be9, .95, 3.2],
+    [0x7a3fd0, .5, 1.8, deg(-67.5)],
+    [0xc080ff, .5, 1.8, deg(22.5)],
+    [0x6a2fb8, .5, 1.8, deg(-157.5)],
+    [0xb77cff, .5, 1.8, deg(112.5)]
+  ];
+  const portals = [...s.el.querySelectorAll('.portal')];
+  const shards = layout.map(([color, r, h]) => {
+    const m = crystal(r, h, color, .22);
+    m.userData = { h, hover: 0 };
+    s.root.add(m);
+    return m;
+  });
+  const ring = new THREE.Mesh(new THREE.TorusGeometry(1, .002, 6, 160), new THREE.MeshBasicMaterial({ color: 0xc298ff, transparent: true, opacity: .25 }));
+  ring.rotation.x = Math.PI / 2 - .06;
+  s.root.add(ring, dust(180, 5.5, .035));
+  s.el.classList.add('live');
+
+  const ray = new THREE.Raycaster();
+  const picked = () => {
+    ray.setFromCamera(s.pointer, s.camera);
+    const hit = ray.intersectObjects(shards, true).find(h => h.object.isMesh);
+    return hit ? shards.indexOf(hit.object.parent) : -1;
+  };
+  // Klick auf den Kristall wirkt wie ein Klick auf seine Beschriftung
+  s.click = () => portals[picked()]?.click();
+
+  // Mausrad: jeder Dreh rückt die Kristalle einen Platz weiter. Nach einer vollen Runde
+  // (auch rückwärts) scrollt die Seite normal weiter.
+  let step = 0, lastStep = 0, eased = 0;
+  s.el.addEventListener('wheel', e => {
+    const dir = Math.sign(e.deltaY);
+    if (e.ctrlKey || !dir || step + dir < 0 || step + dir > 4) return;
+    e.preventDefault();
+    if (e.timeStamp - lastStep < 350) return;
+    lastStep = e.timeStamp;
+    step += dir;
+  }, { passive: false });
+
+  const point = new THREE.Vector3();
+  const toScreen = (x, y, z) => {
+    point.set(x, y, z).project(s.camera);
+    return [(point.x + 1) / 2 * s.el.clientWidth, (1 - point.y) / 2 * s.el.clientHeight];
+  };
+  s.update = (t, dt, yaw) => {
+    const wide = s.camera.aspect > 1.1, over = picked();
+    const rx = wide ? 4.8 : 2.1, rz = 2.2;
+    eased += (step * Math.PI / 2 - eased) * (dt ? 1 - Math.exp(-dt * 8) : 0);
+    ring.scale.set(rx, rz, rx);
+    s.canvas.classList.toggle('hot', over >= 0);
+    s.camera.updateMatrixWorld();
+    shards.forEach((m, i) => {
+      const [, , h, start] = layout[i];
+      const u = m.userData;
+      const active = over === i || portals[i].matches(':hover, :focus-visible');
+      u.hover += ((active ? 1 : 0) - u.hover) * Math.min(1, dt * 10 || 1);
+      const a = i ? start + eased + yaw : 0;
+      // alle auf derselben Höhe
+      m.position.set(i ? Math.sin(a) * rx : 0, 0, i ? Math.cos(a) * rz : 0);
+      m.rotation.y = t * .35 + i + u.hover * .5 + (i ? a : eased + yaw);
+      m.scale.setScalar(1 + u.hover * .14);
+
+      const depth = i ? Math.cos(a) : 1;
+      const [px] = toScreen(m.position.x, 0, m.position.z);
+      // Beschriftungen: Mitte oben, vordere unten, hintere eine Zeile tiefer
+      const [, py] = toScreen(0, i ? -1.35 : h / 2 + .15, 0);
+      const style = portals[i].style;
+      style.left = px + 'px';
+      style.top = (i ? py + THREE.MathUtils.clamp(.5 - depth * 1.5, 0, 1) * 50 : py - portals[i].offsetHeight) + 'px';
+      style.zIndex = Math.round((depth + 1) * 10);
+      portals[i].classList.toggle('hot', over === i);
+    });
+  };
+
+  const motionBtn = document.getElementById('motionBtn');
+  const showMotion = () => {
+    motionBtn.setAttribute('aria-pressed', !motion);
+    motionBtn.textContent = motion ? 'Animation anhalten' : 'Animation starten';
+  };
+  motionBtn.addEventListener('click', () => { motion = !motion; showMotion(); });
+  showMotion();
+});
+
+// ---------- Spiel: schwebende Inseln ----------
+stage('worldStage', { distance: 13.5, height: 4.2, lookY: -.1, label: 'Schwebende Inseln mit Kristallen unter einem violetten Mond.' }, s => {
+  const sky = new THREE.HemisphereLight(0xe8c8ff, 0x22103a, 1.8);
+  const sun = new THREE.DirectionalLight(0xffc4e8, 2.4); sun.position.set(5, 6, 3);
+  const heart = new THREE.PointLight(0xb36bff, 8, 12); heart.position.set(0, 1.8, 0);
+  s.scene.add(sky, sun);
+  s.root.add(heart);
+
+  const islands = [];
+  function island(x, y, z, r, trees) {
+    const g = new THREE.Group();
+    const rockGeo = new THREE.ConeGeometry(r, r * 1.7, 9, 3);
+    rockGeo.rotateX(Math.PI);
+    // Gleiche Eckpunkte gleich verschieben, damit keine Risse entstehen
+    const p = rockGeo.attributes.position, moved = new Map();
+    for (let i = 0; i < p.count; i++) {
+      const k = [p.getX(i), p.getY(i), p.getZ(i)].map(v => v.toFixed(2)).join();
+      if (!moved.has(k)) moved.set(k, p.getY(i) < r * .8 ? [rnd(-.12, .12) * r, rnd(-.15, .1) * r, rnd(-.12, .12) * r] : [0, 0, 0]);
+      const [a, b, c] = moved.get(k);
+      p.setXYZ(i, p.getX(i) + a, p.getY(i) + b, p.getZ(i) + c);
+    }
+    const rock = new THREE.Mesh(rockGeo, flat(0x3d2460, { roughness: .9, metalness: 0 }));
+    rock.position.y = -r * .85;
+    const top = new THREE.Mesh(new THREE.CylinderGeometry(r * 1.04, r, r * .16, 9), flat(0x7752a8, { roughness: .85, metalness: 0 }));
+    g.add(rock, top);
+    for (let i = 0; i < trees; i++) {
+      const a = rnd(0, Math.PI * 2), d = rnd(.4, .85) * r, h = rnd(.3, .6);
+      const tree = new THREE.Mesh(new THREE.ConeGeometry(h * .32, h, 6), flat(rnd() > .5 ? 0x2c6a78 : 0x4a2f86, { roughness: .8 }));
+      tree.position.set(Math.cos(a) * d, h / 2 + r * .08, Math.sin(a) * d);
+      g.add(tree);
+    }
+    g.position.set(x, y, z);
+    g.userData = { y, phase: rnd(0, 6) };
+    s.root.add(g);
+    islands.push(g);
+    return g;
+  }
+
+  const main = island(0, 0, 0, 2.1, 14);
+  const big = crystal(.38, 1.7, 0xc58cff, .7); big.position.y = 1.25; main.add(big);
+  [[.7, .3], [-.6, .5], [.1, -.8]].forEach(([x, z]) => {
+    const c = crystal(.14, .6, 0x9d6bff, .6); c.position.set(x, .4, z); c.rotation.set(z * .4, 0, -x * .4); main.add(c);
+  });
+  [[-3.6, .6, -.8, .9], [3.4, -.5, .6, .8], [1.4, 1.5, -3.2, .65], [-1.6, -1, 3, .55]].forEach(([x, y, z, r]) => {
+    const g = island(x, y, z, r, 4);
+    const c = crystal(.13, .55, 0xd49bff, .7); c.position.y = .45; g.add(c);
+  });
+
+  const moon = new THREE.Mesh(new THREE.IcosahedronGeometry(.9, 2), flat(0xd9b3ff, { emissive: 0x9a5fe0, emissiveIntensity: .7 }));
+  moon.position.set(-2.8, 2.5, -4.5);
+  s.scene.add(moon);
+  const stars = dust(220, 8, .04);
+  s.scene.add(stars);
+
+  s.root.position.y = .2;
+
+  document.querySelectorAll('[data-time]').forEach(btn => btn.addEventListener('click', () => {
+    const night = btn.dataset.time === 'night';
+    document.querySelectorAll('[data-time]').forEach(b => b.setAttribute('aria-pressed', b === btn));
+    s.el.classList.toggle('night', night);
+    sky.intensity = night ? .6 : 1.8;
+    sun.color.set(night ? 0x8ea8ff : 0xffc4e8);
+    sun.intensity = night ? .9 : 2.4;
+    heart.intensity = night ? 22 : 8;
+    stars.material.size = night ? .08 : .04;
+  }));
+
+  s.update = t => {
+    islands.forEach(g => g.position.y = g.userData.y + Math.sin(t * .8 + g.userData.phase) * .12);
+    big.rotation.y = t * .6;
+  };
+});
+</script>
 </body>
 </html>
